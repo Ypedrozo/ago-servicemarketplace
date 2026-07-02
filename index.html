@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGO - Modern Service Marketplace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo-area">
+                <span class="logo-title">AGO</span>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-outline" id="btn-offer-service">Ofrecer Servicio</button>
+                <button class="btn btn-primary" id="btn-post-desire">Publicar Deseo</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-badge">El nuevo estándar en servicios</span>
+            <h1>Conecta con talento. <br><span class="text-gradient">Hazlo realidad.</span></h1>
+            <p>La plataforma inteligente donde los mejores profesionales se encuentran con las necesidades más específicas.</p>
+            
+            <div class="search-wrapper">
+                <div class="search-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--gray-400); margin-right: 10px;"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input type="text" id="searchInput" placeholder="Ej. Desarrollador web, Editor de video, Traductor...">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="tabs-wrapper">
+        <div class="tabs-container">
+            <button class="tab-btn active" id="tab-offers">Explorar Servicios</button>
+            <button class="tab-btn" id="tab-requests">Ver Deseos de Trabajo</button>
+        </div>
+    </div>
+
+    <main class="main-content">
+        
+        <div id="section-offers" class="grid-container">
+            <div class="card" data-title="diseño logo desarrollo web profesional react">
+                <div class="card-body">
+                    <div class="card-header-top">
+                        <span class="badge badge-primary">Servicio Destacado</span>
+                    </div>
+                    <h3 class="card-title">Desarrollo Web Profesional en React</h3>
+                    <div class="card-user">
+                        <div class="avatar">CM</div>
+                        <span>Carlos Mendoza (Ing. de Software)</span>
+                    </div>
+                    <p class="card-text">Creo tu sitio web corporativo o tienda online totalmente optimizada para dispositivos móviles y SEO.</p>
+                </div>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <span class="price-label">Desde</span>
+                        <span class="price">$350</span>
+                    </div>
+                    <button class="btn btn-primary btn-sm card-action-btn">Contratar</button>
+                </div>
+            </div>
+
+            <div class="card" data-title="diseño grafico logo marca branding">
+                <div class="card-body">
+                    <div class="card-header-top">
+                        <span class="badge badge-light">Servicio</span>
+                    </div>
+                    <h3 class="card-title">Diseño de Logotipo y Branding Completo</h3>
+                    <div class="card-user">
+                        <div class="avatar avatar-pink">AS</div>
+                        <span>Ana María Silva (Diseñadora)</span>
+                    </div>
+                    <p class="card-text">Dale identidad a tu negocio. Incluye paleta de colores, tipografías y manual de uso para redes sociales.</p>
+                </div>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <span class="price-label">Precio fijo</span>
+                        <span class="price">$120</span>
+                    </div>
+                    <button class="btn btn-primary btn-sm card-action-btn">Contratar</button>
+                </div>
+            </div>
+
+            <div class="card" data-title="clases ingles ingles nativo tutor negocios">
+                <div class="card-body">
+                    <div class="card-header-top">
+                        <span class="badge badge-light">Servicio</span>
+                    </div>
+                    <h3 class="card-title">Clases de Inglés de Negocios Online</h3>
+                    <div class="card-user">
+                        <div class="avatar avatar-green">JD</div>
+                        <span>John Doe (Certified Tutor)</span>
+                    </div>
+                    <p class="card-text">Mejora tu fluidez para entrevistas de trabajo y presentaciones comerciales. Sesiones 1 a 1.</p>
+                </div>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <span class="price-label">Por hora</span>
+                        <span class="price">$25</span>
+                    </div>
+                    <button class="btn btn-primary btn-sm card-action-btn">Contratar</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="section-requests" class="grid-container hidden">
+            <div class="card" data-title="necesito editor video youtube tiktok">
+                <div class="card-body">
+                    <div class="card-header-top">
+                        <span class="badge badge-secondary">Buscando Talento</span>
+                    </div>
+                    <h3 class="card-title">Necesito Editor de Video para Canal de YouTube</h3>
+                    <div class="card-user">
+                        <div class="avatar avatar-orange">DK</div>
+                        <span>David K. (Creador de Contenido)</span>
+                    </div>
+                    <p class="card-text">Busco editor con experiencia en cortes dinámicos y subtítulos estilo TikTok para videos semanales.</p>
+                </div>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <span class="price-label">Presupuesto</span>
+                        <span class="price">$40 <span style="font-size: 0.8rem; font-weight: 400; color: var(--gray-500);">/video</span></span>
+                    </div>
+                    <button class="btn btn-dark btn-sm card-action-btn">Postularme</button>
+                </div>
+            </div>
+
+            <div class="card" data-title="traduccion texto articulos blog ingles español fintech">
+                <div class="card-body">
+                    <div class="card-header-top">
+                        <span class="badge badge-secondary">Buscando Talento</span>
+                    </div>
+                    <h3 class="card-title">Traducción de 5 Artículos de Blog (En -> Es)</h3>
+                    <div class="card-user">
+                        <div class="avatar avatar-purple">FT</div>
+                        <span>Empresa FinTech</span>
+                    </div>
+                    <p class="card-text">Requiero traducir posts técnicos sobre finanzas del inglés al español neutro. Busco excelente ortografía.</p>
+                </div>
+                <div class="card-footer">
+                    <div class="price-block">
+                        <span class="price-label">Presupuesto total</span>
+                        <span class="price">$80</span>
+                    </div>
+                    <button class="btn btn-dark btn-sm card-action-btn">Postularme</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
